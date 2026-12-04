@@ -25,8 +25,8 @@ dependencies {
     testImplementation libs.junit.jupiter.api
     testImplementation libs.junit.jupiter.engine
     testRuntimeOnly "org.junit.platform:junit-platform-launcher"
-    testImplementation group: 'com.google.testing.compile', name: 'compile-testing', version: '0.24.0'
-    testImplementation group: 'com.approvaltests', name: 'approvaltests', version: '32.2.0'
+    testImplementation "com.google.testing.compile:compile-testing:0.24.0"
+    testImplementation "com.approvaltests:approvaltests:32.2.0"
     testImplementation 'org.instancio:instancio-junit:6.2.2'
     testAnnotationProcessor project(":lens")
 }
@@ -58,7 +58,7 @@ jacocoTestReport {
 }
 
 testlogger {
-    slowThreshold 500
+    slowThreshold = 500
 }
 
 clean { delete += "tmp" }
