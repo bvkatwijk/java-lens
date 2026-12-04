@@ -43,7 +43,7 @@ Each part of the DSL is an immutable functional object allowing easy extraction 
 public static final Lens<Person, String> PERSON_CITY_NAME_LENS = PersonLens.µ
             .address()
             .city()
-            .name()
+            .name();
 public static final Function<Person, Person> PERSON_MOVE_NEW_YORK = PERSON_CITY_NAME_LENS.with("New York")
 ```
 
