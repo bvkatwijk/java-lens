@@ -1,6 +1,9 @@
 [versions]
+#https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter
 junit-jupiter = "6.1.3"
+#https://mvnrepository.com/artifact/org.projectlombok/lombok
 lombok = "1.18.48"
+#https://mvnrepository.com/artifact/io.vavr/vavr
 vavr = "1.1.0"
 
 [libraries]
