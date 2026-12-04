@@ -12,3 +12,5 @@
   - collection
     - modifyEach
 - maybe vavr add-on module?
+  - currently runtime dependency
+  - requires support for supplying collections
